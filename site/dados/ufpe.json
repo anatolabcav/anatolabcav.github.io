@@ -1,7 +1,288 @@
 {
   "_leia": "Arquivo GERADO por ferramentas/atualizar-noticias.js. Não edite à mão — a próxima execução sobrescreve tudo. As notícias do laboratório ficam em lihof.json.",
-  "atualizado": "2026-11-18T15:28:55.032Z",
+  "atualizado": "2026-12-09T20:27:22.124Z",
   "itens": [
+    {
+      "titulo": "MEC destina 13,5 mil vagas às universidades federais para ampliar cursos e fortalecer instituições",
+      "resumo": "Portarias contemplam 103 vagas para docentes e 287 para técnicos administrativos para a UFPE. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-09",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7608266",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "visto": true
+    },
+    {
+      "titulo": "UFPE avança em parcerias internacionais com universidade francesa",
+      "resumo": "Novo modelo de cooperação é estruturado a partir de projetos conjuntos de pesquisa. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-09",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7608255",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "visto": true
+    },
+    {
+      "titulo": "Colégio de Aplicação realiza sorteio para ingresso de novos estudantes no 6º ano do Ensino Fundamental",
+      "resumo": "O sorteio público será realizado às 15h desta quarta (10), com transmissão ao vivo pelo YouTube. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-09",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7608238",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "visto": true
+    },
+    {
+      "titulo": "UFPE recebe doação de mais de 7 mil itens da Seap e da Receita Federal nesta quarta (9)",
+      "resumo": "Entrega faz parte do projeto Receita Cidadã e do programa Novos Passos, que promovem a ressocialização e a inclusão social. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-07",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7606822",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/07.12.26+fotReceitaFederal.png/089ea2b8-8461-4019-be80-1930f416133c?t=1796676286307",
+      "visto": true
+    },
+    {
+      "titulo": "Parque.TeC UFPE concorre ao Prêmio Recife de Inovação 2026",
+      "resumo": "A votação popular da premiação foi prorrogada até esta terça (8). Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-07",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7606800",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/07.12.26+fotParque.tec.png/4d590691-3df6-421f-b499-49c436a1b2fb?t=1796676268548",
+      "visto": true
+    },
+    {
+      "titulo": "Campanha Dezembro Laranja realiza 142 atendimentos no Hospital das Clínicas",
+      "resumo": "Do total de pessoas avaliadas, 47 apresentaram lesões suspeitas de câncer de pele e já saíram com o acompanhamento agendado. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-07",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7607260",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/07.12.26+fotDezembroLaranja.png/0aa5e190-75c2-4fbf-835e-a45d6e00f3e6?t=1796676248232",
+      "visto": true
+    },
+    {
+      "titulo": "Pró-reitora de Extensão da UFPE recebe Troféu Conhecimento e Reparação na 4ª Bienal Black Brazil Art",
+      "resumo": "A homenagem ocorre às 18h desta segunda (7), no Centro Cultural Cais do Sertão. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-07",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7606811",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/07.12.26+fotBienalBlack.png/074676d3-2295-4aac-9e14-3c48b78f81d0?t=1796676274803",
+      "visto": true
+    },
+    {
+      "titulo": "Congresso Internacional das Licenciaturas premia cinco trabalhos da Licenciatura em Química do CAA",
+      "resumo": "Os artigos, que ficaram com a primeira e terceira colocações no congresso, serão publicados em revista científica internacional. Assessoria de Comunicação Social da…",
+      "data": "2026-12-07",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7606789",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/07.12.26+fotCongressoCAA.png/5309c8e4-8489-4f5c-9e23-bd68c3ac9e99?t=1796676251598",
+      "visto": true
+    },
+    {
+      "titulo": "UFPE terá primeiro curso de Engenharia Física do Nordeste a partir de 2027",
+      "resumo": "A graduação terá aulas nos turnos da manhã e da tarde. Serão oferecidas 25 vagas ao todo. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-04",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7605019",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/04.12.26+fotEngenhariaF%C3%ADsica.png/1e922671-f6ed-4605-9e71-dfbc52789bee?t=1796394579493",
+      "visto": true
+    },
+    {
+      "titulo": "Cebio faz levantamento da demanda de animais de laboratório para 2027",
+      "resumo": "Pesquisadores da UFPE devem preencher formulário eletrônico até o dia 20 de dezembro. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-04",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7604968",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/04.12.26+fotCebio.png/2275f5c3-becf-4b13-ab81-43a15820f3e7?t=1796394468377",
+      "visto": true
+    },
+    {
+      "titulo": "HC participa de campanha nacional de prevenção do câncer de pele",
+      "resumo": "Avaliações dermatológicas e orientações sobre doença serão ofertadas gratuitamente, sem necessidade de inscrição prévia. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-04",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7605773",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/04.12.26+fotHCMutir%C3%A3o.png/d471217a-e84a-4525-b474-a28a2b5f25e2?t=1796676240837",
+      "visto": true
+    },
+    {
+      "titulo": "Professor da UFPE é coautor de artigo sobre a filosofia como experiência ética no Ensino Médio",
+      "resumo": "O trabalho foi publicado com destaque e em diversos idiomas pela Revista Sociedade Científica. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-04",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7605008",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/04.12.26+fotJunot.png/7be7c858-d451-47ad-a7d7-df860e00b42b?t=1796394507767",
+      "visto": true
+    },
+    {
+      "titulo": "Papo Circular mostra como os estudantes estão lidando com os exames finais",
+      "resumo": "O Papo Circular mostra ainda os assuntos que mais têm atraído a atenção dos alunos. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-04",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7604838",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "visto": true
+    },
+    {
+      "titulo": "O papel do Biotério da UFPE no avanço da ciência e da saúde",
+      "resumo": "O Biotério desenvolve pesquisas que contribuem para o avanço do conhecimento e para a descoberta de novas possibilidades em diversas áreas. Assessoria de Comunicação…",
+      "data": "2026-12-03",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7604154",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "visto": true
+    },
+    {
+      "titulo": "Abertura da IV Mostra das Ações do Pibid UFPE celebra parceria entre Universidade e escolas da Educação Básica",
+      "resumo": "O evento foi palco de apresentações de projetos de iniciação à docência desenvolvidos por estudantes de cursos de licenciatura da UFPE. Assessoria de Comunicação…",
+      "data": "2026-12-03",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7603483",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/03.12.26+fotMostraPibid.png/986e949f-c490-492e-969e-2773eeb9655e?t=1796334096849",
+      "visto": true
+    },
+    {
+      "titulo": "UFPE recebe Medalha Mérito Legislativo da Câmara dos Deputados",
+      "resumo": "A Universidade foi representada no evento pelo vice-reitor Moacyr Araújo. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-03",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7603472",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/03.12.26+fotMedalhaBSB.png/f36763e5-26cb-41b0-8bc6-dd7a2b342989?t=1796332859685",
+      "visto": true
+    },
+    {
+      "titulo": "UFPE e Sport Club do Recife ampliam parcerias",
+      "resumo": "Entre as ações incluídas na parceria estão a oferta de estágio para estudantes da Universidade e projetos de preservação da memória do clube. Assessoria de Comunicação…",
+      "data": "2026-12-03",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7603461",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/03.12.26+fotSport.png/6676d6b9-62a1-45c7-8e4f-eaed00faccd7?t=1796332866733",
+      "visto": true
+    },
+    {
+      "titulo": "Núcleo de Políticas LGBTI+ inicia Dezembro Vermelho com programação na Biblioteca Central",
+      "resumo": "As atividades marcam a transição entre o encerramento do Novembro Negro e o início do Dezembro Vermelho. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-03",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7604185",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/03.12.26+fotDezembroVermelho.png/f4929db8-ea40-4851-b891-b2ca8a40a505?t=1796332853380",
+      "visto": true
+    },
+    {
+      "titulo": "Pró-Reitoria de Cultura disponibiliza agenda cultural para o mês de dezembro",
+      "resumo": "As atividades incluem mostras no Cinema UFPE, o projeto Música em Movimento e o Festival de Artes do Colégio de Aplicação. Assessoria de Comunicação Social da UFPE",
+      "data": "2026-12-02",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7594082",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/02.12.26+fotProcult.png/b4819e76-b2a9-4695-a718-a6f3e521b1a4?t=1796242573341",
+      "visto": true
+    },
+    {
+      "titulo": "Pesquisa de monitoramento de reservatórios ganha prêmio em concurso de inovação",
+      "resumo": "Tecnologia pode complementar rede de monitoramento atual e apoiar estudos hidrológicos e segurança de barragens e sistemas de alerta de cheias. Assessoria de…",
+      "data": "2026-12-02",
+      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7594071",
+      "fonte": "UFPE",
+      "tags": [
+        "Universidade"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7591978/02.12.26+fotReservat%C3%B3rios.png/9838dd28-6560-4053-8720-29b652443d76?t=1796242576201",
+      "visto": true
+    },
+    {
+      "titulo": "Novembro Negro CAV terá debates, oficina de dança e apresentações culturais",
+      "resumo": "O evento tem o propósito de promover um espaço de diálogo, reflexão e valorização da cultura e da identidade negra",
+      "data": "2026-11-24",
+      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7584140",
+      "fonte": "CAV/UFPE",
+      "tags": [
+        "Campus"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7553948/24.11.26+fotNovembroNegroCAV.png/af333f88-b781-42aa-a47c-e4ad755cd6e0?t=1795550476688",
+      "visto": true
+    },
+    {
+      "titulo": "UFPE promove II Simpósio das Residências PRMIAS e PRMSF em Vitória de Santo Antão",
+      "resumo": "Evento reúne residentes, docentes e profissionais de saúde para discutir o território como espaço de cuidado",
+      "data": "2026-11-24",
+      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7584129",
+      "fonte": "CAV/UFPE",
+      "tags": [
+        "Campus"
+      ],
+      "imagem": "https://www.ufpe.br/documents/40615/7553948/24.11.26+fotPRMIAS.png/93c70ddf-06e1-4dac-b790-8b67f7c13984?t=1795550998124",
+      "visto": true
+    },
+    {
+      "titulo": "Comissão Organizadora de Consulta acadêmica divulga Instrução Normativa para escolha de Coordenador(a) e Vice-Coordenador(a) do Curso de Bacharelado em Enfermagem do CAV",
+      "resumo": "23/11/2026 18:31 A Comissão Organizadora da Consulta à comunidade universitária torna pública a Instrução Normativa 002/2026 , do Centro...",
+      "data": "2026-11-23",
+      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7583571",
+      "fonte": "CAV/UFPE",
+      "tags": [
+        "Campus"
+      ],
+      "visto": true
+    },
+    {
+      "titulo": "II SIMPÓSIO DAS RESIDÊNCIAS PRMIAS (CAV)/PRMSF (CCS): Território como lugar de cuidado: diálogos entre intersetorialidade, interculturalidade e equidade na atenção à saúde",
+      "resumo": "Protagonizado pelos residentes do PRMIAS (CAV) ...",
+      "data": "2026-11-23",
+      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7582134",
+      "fonte": "CAV/UFPE",
+      "tags": [
+        "Campus"
+      ],
+      "visto": true
+    },
     {
       "titulo": "Congresso Unificado de Iniciação Científica da UFPE reúne mais de 1,4 mil estudantes em três campi",
       "resumo": "O evento teve como tema “Ciência para o desenvolvimento do pensamento crítico e para o combate à desinformação”",
@@ -10,50 +291,6 @@
       "fonte": "CAV/UFPE",
       "tags": [
         "Campus"
-      ],
-      "visto": true
-    },
-    {
-      "titulo": "Capes garante apoio a programas e bolsistas da UFPE",
-      "resumo": "Medidas emergenciais incluem manutenção das notas dos programas atingidos por incêndio e prorrogação de bolsas por pelo menos seis meses. Assessoria de Comunicação…",
-      "data": "2026-11-18",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7575490",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "visto": true
-    },
-    {
-      "titulo": "Congresso Unificado de Iniciação Científica da UFPE reúne mais de 1,4 mil estudantes em três campi",
-      "resumo": "O evento teve como tema “Ciência para o desenvolvimento do pensamento crítico e para o combate à desinformação”. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-18",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7575479",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "visto": true
-    },
-    {
-      "titulo": "UFPE promove campanha de consumo consciente de água e energia",
-      "resumo": "A campanha faz parte do conjunto de ações voltadas à construção de uma universidade mais sustentável. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-18",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7575457",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "visto": true
-    },
-    {
-      "titulo": "Telenovela é tema do novo episódio do podcast Desteoriza",
-      "resumo": "O episódio aborda o papel da telenovela como manifestação cultural, entretenimento e agente de reflexão social. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-18",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7575440",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
       ],
       "visto": true
     },
@@ -79,197 +316,6 @@
         "Campus"
       ],
       "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotDan%C3%A7a.png/8554285f-c3e6-4dc8-8057-db9a941a3dea?t=1794948372257",
-      "visto": true
-    },
-    {
-      "titulo": "Aprovado Calendário Acadêmico-Administrativo do Ensino de Graduação de 2027",
-      "resumo": "O semestre letivo 2027.1 dos cursos de graduação presenciais e a distância da UFPE tem início no dia 1º de março. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7573905",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26_+fotCalend%C3%A1rio.png/9bb22f29-e2e7-48f7-929a-e2163743af41?t=1794940430309",
-      "visto": true
-    },
-    {
-      "titulo": "UFPE recebe doação de equipamentos da Receita Federal para laboratórios de pesquisa atingidos pelo incêndio",
-      "resumo": "Evento será realizado na próxima segunda (23), às 14h, no Auditório da Reitoria. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7574183",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotDoa%C3%A7%C3%A3oReceita.png/80226d9d-5718-4102-823d-738b060794ef?t=1794948375701",
-      "visto": true
-    },
-    {
-      "titulo": "Quatro docentes da UFPE são eleitos membros titulares da Academia Brasileira de Ciências",
-      "resumo": "São os pesquisadores Moacyr Araújo (vice-reitor), José Luiz de Lima Filho, Ricardo Alencar de Arraes Ximenes e Ana Maria Benko Iseppon. Assessoria de Comunicação…",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7574194",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotABC.png/cfc66213-8ed5-4859-83e7-e14eecfde38b?t=1794948357462",
-      "visto": true
-    },
-    {
-      "titulo": "Profnit-UFPE abre última chamada do ano para credenciamento de docentes em 2027",
-      "resumo": "A solicitação de credenciamento deve ser enviada até o dia 30 de novembro. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7573865",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotProfnit-UFPE.png/fbe76a77-d492-4c88-b496-1212612b0346?t=1794948414866",
-      "visto": true
-    },
-    {
-      "titulo": "Estudantes do CAp são premiados na Olimpíada de Matemática da Unicamp",
-      "resumo": "A equipe recebeu o prêmio de “Destaque Escola Pública” no Nível Beta (Ensino Médio). Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7573725",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotCApOMU.png/978332c9-b42c-4da3-a1f4-227ff2c97fcd?t=1794948398903",
-      "visto": true
-    },
-    {
-      "titulo": "STI informa sobre suspensão dos serviços de TIC da UFPE nesta sexta (20)",
-      "resumo": "Os sistemas institucionais da UFPE e os serviços de conectividade ficarão indisponíveis durante a intervenção. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7573848",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotSuspens%C3%A3oTIC.png/f5fa92eb-0163-4561-81e8-a3030011e663?t=1794948421633",
-      "visto": true
-    },
-    {
-      "titulo": "Cinema UFPE exibe documentário sobre o Grupo Galpão e recebe palestra com Eduardo Moreira",
-      "resumo": "Atividade é realizada como contrapartida social do grupo teatral, com apoio local da coordenação do curso de Teatro e da Procult. Assessoria de Comunicação Social da…",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7573923",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotGalp%C3%A3o.png/6e20032e-01c2-40f0-9a1f-35c70d08fd31?t=1794948380734",
-      "visto": true
-    },
-    {
-      "titulo": "UFPE promove feira de educação financeira e maratona de soluções para o empreendedorismo feminino",
-      "resumo": "Os eventos serão realizados no dia 25 de novembro, durante o XI Encontro de Extensão e Cultura (Enexc). Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-17",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7573888",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/17.11.26+fotEfethon.png/1cd7c7af-da48-474e-aded-410f840acc92?t=1794948366568",
-      "visto": true
-    },
-    {
-      "titulo": "UFPE sedia XX Encontro da Rede Pernambucana de Municípios Saudáveis",
-      "resumo": "O evento ocorre nesta terça (17), no Auditório do CCM. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-16",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7572252",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/16.11.26+fotMunic%C3%ADpiosSaud%C3%A1veis.png/6f4fdf19-bd5f-4054-a654-a48ebe3531ce?t=1794858286787",
-      "visto": true
-    },
-    {
-      "titulo": "Procult reúne materiais para catálogo da Bolsa de Incentivo à Criação Cultural (BICC)",
-      "resumo": "O material vai compilar projetos realizados pelos discentes até o ano passado. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-16",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7572566",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/16.11.26+fotBicc.png/d57a2d2c-b548-4698-a657-034a64ecea00?t=1794858251804",
-      "visto": true
-    },
-    {
-      "titulo": "I Encontro de História da Educação dos Negros ocorre nesta terça (17)",
-      "resumo": "A programação do evento vai contar com o lançamento do livro “De alunas a diretoras: mulheres negras na gestão escolar”. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-16",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7572219",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/16.11.26+fotEduca%C3%A7%C3%A3oNegros.png/4f57ebca-e968-4245-aedd-4d4022b2f3a3?t=1794859504843",
-      "visto": true
-    },
-    {
-      "titulo": "Departamento de Física abre inscrições para o Curso de Verão 2027",
-      "resumo": "O público-alvo são estudantes do último ano de graduação ou recém-graduados em Física e áreas correlatas. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-16",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7572208",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/16.11.26+fotVer%C3%A3o.png/1d11b405-a1e6-4346-ad23-bcf1f698da07?t=1794859533642",
-      "visto": true
-    },
-    {
-      "titulo": "Projeto Reginas oferece educação financeira e gestão de negócios a mulheres empreendedoras",
-      "resumo": "Por meio de oficinas, treinamentos e atividades formativas, o projeto proporciona conhecimentos essenciais para a gestão e o crescimento de negócios. Assessoria de…",
-      "data": "2026-11-13",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7570779",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "visto": true
-    },
-    {
-      "titulo": "UFPE encerra programação do Mês do Servidor com palestra sobre previdência e oficina de saúde mental",
-      "resumo": "As atividades concluem o ciclo de ações da Progepe com foco em planejamento do futuro e relações saudáveis no ambiente de trabalho. Assessoria de Comunicação Social da…",
-      "data": "2026-11-13",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7570205",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/13.11.26+fotM%C3%AAsServidor.png/c0695d9e-9a21-4152-87ec-9e54b9909f27?t=1794594608976",
-      "visto": true
-    },
-    {
-      "titulo": "Nota de Solidariedade à Universidade Regional do Cariri (Urca)",
-      "resumo": "A UFPE e a Urca mantêm uma sólida e frutífera parceria acadêmica e científica há décadas. Assessoria de Comunicação Social da UFPE",
-      "data": "2026-11-13",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7570024",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/13.11.26+fotSolidariedadeUrca.png/c9aeb07e-01f1-4ca7-bddd-d86e1748868d?t=1794599122615",
-      "visto": true
-    },
-    {
-      "titulo": "Professores da UFPE analisam resultados das eleições de 2026 e alegações de fraude",
-      "resumo": "Estudo utiliza método estatístico para verificar a confiabilidade dos resultados eleitorais e não encontra sinais de manipulação nos dados analisados. Assessoria de…",
-      "data": "2026-11-13",
-      "link": "https://www.ufpe.br/ascom/-/asset_publisher/dlhi8nsrz4hK/content/id/7570194",
-      "fonte": "UFPE",
-      "tags": [
-        "Universidade"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7553948/13.11.26+fotElei%C3%A7%C3%B5esFraude.png/9a7e0001-3597-4da2-929b-12fe1b513a3f?t=1794599153137",
       "visto": true
     },
     {
@@ -425,54 +471,6 @@
         "Campus"
       ],
       "imagem": "https://www.ufpe.br/documents/40615/7510927/02.10.26+fotCAVFran%C3%A7a.png/115bf210-6bcb-4b18-a673-8c52e5500beb?t=1790968530815",
-      "visto": true
-    },
-    {
-      "titulo": "CAA e CAV recebem palestras do Conexões Pedagógicas 2026 sobre formação docente",
-      "resumo": "As atividades serão realizadas nos dias 29 e 30 de setembro, de forma presencial. Em Sertânia, o encontro ocorre em 13 de outubro",
-      "data": "2026-09-28",
-      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7502108",
-      "fonte": "CAV/UFPE",
-      "tags": [
-        "Campus"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7460767/28.09.26+fotConex%C3%B5esPedag%C3%B3gicas.png/1a9e5e4f-f7d3-4b07-bbd3-f559ac10c7f9?t=1790629875884",
-      "visto": true
-    },
-    {
-      "titulo": "ExpoCAA reúne cerca de 3 mil estudantes no Centro Acadêmico do Agreste da UFPE",
-      "resumo": "O evento apresentou os cursos de graduação, projetos, laboratórios, espaços acadêmicos e as oportunidades oferecidas no CAA",
-      "data": "2026-09-25",
-      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7499428",
-      "fonte": "CAV/UFPE",
-      "tags": [
-        "Campus"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7460767/25.09.26+fotExpoCAA.png/f7b4f4ef-2bce-4655-ac01-d28d66ff6157?t=1790361061955",
-      "visto": true
-    },
-    {
-      "titulo": "Inscrições abertas para a Expo UFPE 2026",
-      "resumo": "O evento é gratuito e ocorre no dia 8 de outubro, no Campus Recife da UFPE",
-      "data": "2026-09-23",
-      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7495509",
-      "fonte": "CAV/UFPE",
-      "tags": [
-        "Campus"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7460767/23.09.26+fotExpoUFPE.png/ce909c8d-6261-4195-abac-d1702d09359a?t=1790196335002",
-      "visto": true
-    },
-    {
-      "titulo": "Parque.TeC UFPE divulga resultado final do Edital das Unidades de Empreendedorismo e Inovação (UEIs)",
-      "resumo": "A iniciativa contempla a implementação de novas UEIs e o apoio à manutenção das já existentes",
-      "data": "2026-09-18",
-      "link": "https://www.ufpe.br/cav/-/asset_publisher/7UAqmlBTTbfv/content/id/7488138",
-      "fonte": "CAV/UFPE",
-      "tags": [
-        "Campus"
-      ],
-      "imagem": "https://www.ufpe.br/documents/40615/7460767/18.09.26+fotParquetec.png/5f99e960-1e3d-4fa3-850c-68a787802317?t=1789755588534",
       "visto": true
     },
     {
